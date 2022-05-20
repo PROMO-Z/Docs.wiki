@@ -1,0 +1,1 @@
+[Wiki AdvantShop]( http://wiki.advantshop.net/pages/allpages)
